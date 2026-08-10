@@ -37,8 +37,8 @@ npx skills add plaxkk/china-travel-guide --skill china-travel-guide -g -a codex 
 
 ```bash
 git clone https://github.com/plaxkk/china-travel-guide.git
-mkdir -p ~/.codex/skills
-cp -R china-travel-guide/.agents/skills/china-travel-guide ~/.codex/skills/
+mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
+cp -R china-travel-guide/.agents/skills/china-travel-guide "${CODEX_HOME:-$HOME/.codex}/skills"
 ```
 
 更新由安装器管理的副本：
@@ -105,7 +105,7 @@ python3 -m unittest discover -s .agents/skills/china-travel-guide/tests -v
 
 ## 贡献
 
-贡献应保留“维护的快照”和“实时官方核实”之间的区别。修改与行程密切相关的指南时，请包含来源 URL、来源日期和核验日期；更新相关数据或参考文件；并在提交变更前运行[验证](#验证)部分中的所有验证器。
+贡献应保留“维护的快照”和“实时官方核实”之间的区别。修改与行程密切相关的指南时，请包含来源 URL、来源日期和核验日期；更新相关数据或参考文件；并在提交变更前运行[验证](#验证)部分中的所有验证器。`README.md` 是规范版本：任何 README 变更都必须在同一份拉取请求中同步更新全部四个语言版本。
 
 ## 免责声明
 

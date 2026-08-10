@@ -37,8 +37,8 @@ For a dependency-free manual Codex installation:
 
 ```bash
 git clone https://github.com/plaxkk/china-travel-guide.git
-mkdir -p ~/.codex/skills
-cp -R china-travel-guide/.agents/skills/china-travel-guide ~/.codex/skills/
+mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
+cp -R china-travel-guide/.agents/skills/china-travel-guide "${CODEX_HOME:-$HOME/.codex}/skills"
 ```
 
 To update an installer-managed copy:
@@ -105,7 +105,7 @@ Policy maintainers should use the [official source registry](.agents/skills/chin
 
 ## Contributing
 
-Contributions should preserve the distinction between maintained snapshots and live official confirmation. When changing travel-critical guidance, include the source URL, source date, and check date; update the relevant data or reference files; and run all validators in the [Validation](#validation) section before opening a change.
+Contributions should preserve the distinction between maintained snapshots and live official confirmation. When changing travel-critical guidance, include the source URL, source date, and check date; update the relevant data or reference files; and run all validators in the [Validation](#validation) section before opening a change. `README.md` is the canonical edition: every README change must update all four language editions in the same pull request.
 
 ## Disclaimer
 
