@@ -54,10 +54,10 @@ npx skills update -g china-travel-guide
 Codex에서 다음 프롬프트를 사용하세요.
 
 ```text
-$china-travel-guide를 사용해 내 여권, 경로, 날짜 및 목적이 중국 본토 무비자 입국 요건을 충족할 가능성이 있는지 확인해 줘.
-$china-travel-guide를 사용해 내 해외 카드가 Alipay에서 작동하지 않는 이유를 진단하고 실용적인 대안을 알려 줘.
-$china-travel-guide를 사용해 베이징 5일 여행을 계획하고 공식 1차 출처에서 실시간 예약 요건을 확인해 줘.
-$china-travel-guide를 사용해 상하이에서 내 여권을 도난당한 뒤의 대응을 도와줘. 긴급 조치를 먼저 제시해 줘.
+`$china-travel-guide` Skill을 사용해 내 여권, 경로, 날짜 및 목적이 중국 본토 무비자 입국 요건을 충족할 가능성이 있는지 확인해 줘.
+`$china-travel-guide` Skill을 사용해 내 해외 카드가 Alipay에서 작동하지 않는 이유를 진단하고 실용적인 대안을 알려 줘.
+`$china-travel-guide` Skill을 사용해 베이징 5일 여행을 계획하고 공식 1차 출처에서 실시간 예약 요건을 확인해 줘.
+`$china-travel-guide` Skill을 사용해 상하이에서 내 여권을 도난당한 뒤의 대응을 도와줘. 긴급 조치를 먼저 제시해 줘.
 ```
 
 ## 작동 방식
