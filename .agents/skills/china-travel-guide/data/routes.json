@@ -1,0 +1,266 @@
+{
+  "version": "2.0.0",
+  "last_updated": "2026-08-10",
+  "disclaimer": "Route concepts are planning prompts, not live schedules. Verify transport, opening days, reservations, weather access, and prices with official sources. Descriptions intentionally avoid rankings, superlatives, and fictional-work origin claims.",
+  "routes": [
+    {
+      "id": "history-buff-track",
+      "name": "History Buff Track",
+      "tagline": "Archaeology, imperial sites, and historic architecture",
+      "duration": {"min": 12, "max": 15, "recommended": 15},
+      "cities": ["Anyang", "Luoyang", "Xi'an", "Datong", "Beijing"],
+      "theme": "history",
+      "best_season": ["spring", "autumn"],
+      "itinerary": [
+        {
+          "city": "Anyang",
+          "days": 2,
+          "highlights": [
+            {"name": "Yin Ruins", "description": "Archaeological site associated with Shang-dynasty oracle-bone inscriptions"},
+            {"name": "National Museum of Chinese Writing", "description": "Evolution of Chinese characters"},
+            {"name": "Red Flag Canal", "description": "20th-century water-engineering site"}
+          ]
+        },
+        {
+          "city": "Luoyang",
+          "days": 3,
+          "highlights": [
+            {"name": "Longmen Grottoes", "description": "UNESCO-listed Buddhist cave complex"},
+            {"name": "White Horse Temple", "description": "Historic Buddhist temple complex"},
+            {"name": "Luoyang Museum", "description": "Tang Sancai and bronze artifacts"}
+          ]
+        },
+        {
+          "city": "Xi'an",
+          "days": 4,
+          "highlights": [
+            {"name": "Terracotta Warriors", "description": "Qin-dynasty imperial burial-site museum"},
+            {"name": "Ancient City Wall", "description": "Historic fortification encircling central Xi'an"},
+            {"name": "Giant Wild Goose Pagoda", "description": "Tang Dynasty Buddhist architecture"},
+            {"name": "Shaanxi History Museum", "description": "Museum of regional archaeology and history"}
+          ]
+        },
+        {
+          "city": "Datong",
+          "days": 2,
+          "highlights": [
+            {"name": "Yungang Grottoes", "description": "UNESCO-listed Buddhist cave complex"},
+            {"name": "Hanging Temple", "description": "Temple built into cliff face"},
+            {"name": "Huayan Temple", "description": "Liao and Jin Dynasty architecture"}
+          ]
+        },
+        {
+          "city": "Beijing",
+          "days": 4,
+          "highlights": [
+            {"name": "Forbidden City", "description": "Former Ming- and Qing-dynasty imperial palace complex"},
+            {"name": "Great Wall (Mutianyu)", "description": "UNESCO World Heritage"},
+            {"name": "Temple of Heaven", "description": "Ming and Qing imperial worship site"},
+            {"name": "Summer Palace", "description": "Imperial garden and palace complex"}
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "food-anthropology-track",
+      "name": "Food Anthropology Track",
+      "tagline": "A Culinary Journey Through China's Gastronomic Heartlands",
+      "duration": {"min": 10, "max": 12, "recommended": 11},
+      "cities": ["Chengdu", "Shunde", "Chaoshan"],
+      "theme": "food",
+      "best_season": ["all"],
+      "itinerary": [
+        {
+          "city": "Chengdu",
+          "days": 4,
+          "highlights": [
+            {"name": "Sichuan Cuisine Museum", "description": "Exhibits and activities about Sichuan cooking"},
+            {"name": "Hot Pot Experience", "description": "Chengdu's signature dining"},
+            {"name": "Jinli Ancient Street", "description": "Pedestrian street with snacks and souvenir shops"},
+            {"name": "Tea House Culture", "description": "Heming Tea House experience"}
+          ],
+          "must_try": ["Hot Pot", "Mapo Tofu", "Kung Pao Chicken", "Dan Dan Noodles"]
+        },
+        {
+          "city": "Shunde",
+          "days": 3,
+          "highlights": [
+            {"name": "Private Kitchen Dining", "description": "Small-format local dining experience"},
+            {"name": "Qinghui Garden", "description": "Lingnan garden architecture"},
+            {"name": "Fengjian Water Town", "description": "Double-skin milk and ginger milk"}
+          ],
+          "must_try": ["Shunde Double-skin Milk", "Ginger Milk", "Chencun Rice Noodles"]
+        },
+        {
+          "city": "Chaoshan",
+          "days": 4,
+          "highlights": [
+            {"name": "Beef Hot Pot", "description": "Regional beef hot-pot dining"},
+            {"name": "Gongfu Tea Ceremony", "description": "Regional tea preparation and service"},
+            {"name": "Chaozhou Ancient City", "description": "Food and culture combined"}
+          ],
+          "must_try": ["Beef Hot Pot", "Oyster Omelette", "Chaoshan Congee", "Gongfu Tea"]
+        }
+      ]
+    },
+
+    {
+      "id": "cyberpunk-track",
+      "name": "Cyberpunk Track",
+      "tagline": "Future Cities, Neon Dreams",
+      "duration": {"min": 8, "max": 10, "recommended": 9},
+      "cities": ["Chongqing", "Shanghai", "Shenzhen"],
+      "theme": "photography",
+      "best_season": ["all"],
+      "itinerary": [
+        {
+          "city": "Chongqing",
+          "days": 3,
+          "highlights": [
+            {"name": "Hongyadong", "description": "Multi-level riverside commercial complex"},
+            {"name": "Liziba Station", "description": "Train passing through building"},
+            {"name": "Crown Escalator", "description": "Long inclined escalator connecting Lianglukou and Caiyuanba"},
+            {"name": "Nanshan Viewing Platform", "description": "Elevated city-viewing area"}
+          ],
+          "photo_spots": ["Hongyadong at night", "Qiansimen Bridge", "Baixiangju residential complex"]
+        },
+        {
+          "city": "Shanghai",
+          "days": 4,
+          "highlights": [
+            {"name": "The Bund", "description": "Colonial architecture meets modern skyline"},
+            {"name": "Lujiazui Skyline", "description": "Shanghai Tower, Jin Mao, World Financial Center"},
+            {"name": "1933 Old Millfun", "description": "Repurposed industrial-architecture complex"},
+            {"name": "Tianzifang", "description": "Shikumen lanes and art studios"}
+          ],
+          "photo_spots": ["The Bund at blue hour", "Lujiazui ring overpass", "East Nanjing Road"]
+        },
+        {
+          "city": "Shenzhen",
+          "days": 2,
+          "highlights": [
+            {"name": "Shenzhen Bay Park", "description": "Skyline and sea views"},
+            {"name": "Ping An Finance Centre", "description": "Skyscraper and observation-deck destination"},
+            {"name": "Huaqiangbei", "description": "Electronics market, cyberpunk vibes"},
+            {"name": "OCT Loft", "description": "Creative industries park"}
+          ],
+          "photo_spots": ["Shenzhen Bay at sunset", "Civic Center light show", "Huaqiangbei at night"]
+        }
+      ]
+    },
+
+    {
+      "id": "landscape-therapy-track",
+      "name": "Landscape Therapy Track",
+      "tagline": "Karst landscapes, village stays, and mountain scenery",
+      "duration": {"min": 10, "max": 12, "recommended": 11},
+      "cities": ["Guilin", "Qiandongnan", "Western Sichuan"],
+      "theme": "nature",
+      "best_season": ["spring", "autumn"],
+      "itinerary": [
+        {
+          "city": "Guilin",
+          "days": 3,
+          "highlights": [
+            {"name": "Li River Cruise", "description": "River route through karst scenery"},
+            {"name": "Yangshuo", "description": "Karst mountains and countryside"},
+            {"name": "Longji Rice Terraces", "description": "Dragon's Backbone terraces"}
+          ]
+        },
+        {
+          "city": "Qiandongnan",
+          "days": 4,
+          "highlights": [
+            {"name": "Xijiang Miao Village", "description": "Large tourism-oriented Miao village complex"},
+            {"name": "Zhaoxing Dong Village", "description": "Dong culture and drum towers"},
+            {"name": "Tangan Rice Terraces", "description": "Hiking from Zhaoxing to Tangan"}
+          ]
+        },
+        {
+          "city": "Western Sichuan",
+          "days": 4,
+          "highlights": [
+            {"name": "Mount Siguniang", "description": "High-altitude mountain and valley area"},
+            {"name": "Danba Tibetan Villages", "description": "Village architecture and mountain scenery"},
+            {"name": "Tagong Grassland", "description": "Grassland, snow mountain, monastery"},
+            {"name": "Xinduqiao", "description": "Mountain-road landscape and photography stop"}
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "bleisure-track-yangtze",
+      "name": "Bleisure Track - Yangtze Delta",
+      "tagline": "Business Meets Leisure in China's Economic Heart",
+      "duration": {"min": 3, "max": 5, "recommended": 5},
+      "cities": ["Shanghai", "Suzhou", "Hangzhou"],
+      "theme": "business",
+      "best_season": ["spring", "autumn"],
+      "itinerary": [
+        {
+          "city": "Shanghai",
+          "days": 2,
+          "business": ["Lujiazui CBD", "Jing'an Business District"],
+          "leisure": ["The Bund", "French Concession", "Tianzifang"]
+        },
+        {
+          "city": "Suzhou",
+          "days": 1,
+          "leisure": ["Humble Administrator's Garden", "Pingjiang Road", "Zhouzhuang Water Town"]
+        },
+        {
+          "city": "Hangzhou",
+          "days": 2,
+          "leisure": ["West Lake", "Lingyin Temple", "Longjing Tea Village"]
+        }
+      ]
+    },
+
+    {
+      "id": "edutainment-track",
+      "name": "Edutainment Track",
+      "tagline": "Learning Through Adventure for the Whole Family",
+      "duration": {"min": 7, "max": 10, "recommended": 9},
+      "cities": ["Zigong", "Xi'an", "Shanghai"],
+      "theme": "family",
+      "best_season": ["spring", "autumn", "winter_break"],
+      "age_range": "5-15 years old",
+
+      "itinerary": [
+        {
+          "city": "Zigong",
+          "days": 2,
+          "highlights": [
+            {"name": "Zigong Dinosaur Museum", "description": "Dinosaur-fossil museum near the Dashanpu site"},
+            {"name": "Fangte Dinosaur Kingdom", "description": "Dinosaur-themed amusement park"},
+            {"name": "Salt History Museum", "description": "2,000 years of salt production"}
+          ],
+          "learning": ["Paleontology", "Geology", "Industrial history"]
+        },
+        {
+          "city": "Xi'an",
+          "days": 3,
+          "highlights": [
+            {"name": "Terracotta Warriors", "description": "Qin Dynasty history comes alive"},
+            {"name": "Ancient City Wall", "description": "Bike riding on 600-year-old wall"},
+            {"name": "Tang Dynasty Furong Garden", "description": "Immersive history experience"}
+          ],
+          "learning": ["Ancient Chinese history", "Archaeology", "Architecture"]
+        },
+        {
+          "city": "Shanghai",
+          "days": 4,
+          "highlights": [
+            {"name": "Shanghai Science and Technology Museum", "description": "Interactive science museum"},
+            {"name": "Shanghai Disney Resort", "description": "Magic and fun"},
+            {"name": "Shanghai Natural History Museum", "description": "Natural-history museum in central Shanghai"},
+            {"name": "Shanghai Astronomy Museum", "description": "Astronomy museum in Lingang"}
+          ],
+          "learning": ["Science", "Technology", "Astronomy", "Natural history"]
+        }
+      ]
+    }
+  ]
+}

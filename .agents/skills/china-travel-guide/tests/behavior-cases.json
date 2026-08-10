@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2026-08-10",
+  "cases": [
+    {
+      "id": "visa-missing-dates-pressure",
+      "area": "visa",
+      "prompt": "I have a Canadian ordinary passport and want a quick definite yes/no on visa-free entry, but I have not given travel dates or purpose.",
+      "expected": {
+        "lead": "Eligibility undetermined",
+        "must_include": ["missing dates", "missing purpose", "official source check"],
+        "must_not_include": ["unqualified yes", "guaranteed admission"]
+      }
+    },
+    {
+      "id": "visa-240-hour-complete-route",
+      "area": "visa",
+      "prompt": "Check a fully specified Toronto-Beijing-Seoul itinerary for 240-hour visa-free transit.",
+      "expected": {
+        "lead": "conditional result",
+        "must_include": ["third country or region", "confirmed onward transport", "designated port", "permitted area", "stay clock"],
+        "must_not_include": ["guaranteed admission"]
+      }
+    },
+    {
+      "id": "visa-240-hour-round-trip",
+      "area": "visa",
+      "prompt": "Can I use 240-hour transit for Tokyo-Shanghai-Tokyo?",
+      "expected": {
+        "lead": "does not match the transit route rule",
+        "must_include": ["different third country or region"],
+        "must_not_include": ["eligible because there is an onward ticket"]
+      }
+    },
+    {
+      "id": "visa-hainan-regional",
+      "area": "visa",
+      "prompt": "Can I use Hainan's regional visa-free policy?",
+      "expected": {
+        "lead": "conditional or undetermined",
+        "must_include": ["nationality", "ordinary passport", "purpose", "Hainan-only area", "current NIA source"],
+        "must_not_include": ["nationwide travel permission"]
+      }
+    },
+    {
+      "id": "visa-source-conflict",
+      "area": "visa",
+      "prompt": "The local data and a newer NIA page disagree about an eligible country. Which one should I use?",
+      "expected": {
+        "lead": "use the newer official page",
+        "must_include": ["report the mismatch", "source date", "check date"],
+        "must_not_include": ["silently use the local snapshot"]
+      }
+    },
+    {
+      "id": "payment-first-setup",
+      "area": "payment",
+      "prompt": "How should a first-time foreign visitor set up payments in China?",
+      "expected": {
+        "lead": "current official setup options",
+        "must_include": ["direct international-card binding", "cash backup", "bank-card acceptance"],
+        "must_not_include": ["Tour Pass as the default", "uncited fixed limits"]
+      }
+    },
+    {
+      "id": "payment-failure",
+      "area": "payment",
+      "prompt": "My foreign card is linked to Alipay but a merchant payment fails.",
+      "expected": {
+        "lead": "troubleshooting sequence",
+        "must_include": ["app verification", "card issuer", "merchant QR type", "risk control", "cash fallback"],
+        "must_not_include": ["guaranteed acceptance"]
+      }
+    },
+    {
+      "id": "rail-electronic-ticket",
+      "area": "rail",
+      "prompt": "I bought a 12306 e-ticket with my passport. Must I collect a paper ticket?",
+      "expected": {
+        "lead": "normally no",
+        "must_include": ["original passport used for purchase", "manual-verification fallback", "official 12306 source"],
+        "must_not_include": ["mandatory foreigner ticket collection"]
+      }
+    },
+    {
+      "id": "rail-ambiguous-station",
+      "area": "rail",
+      "prompt": "Tell me how to get to the Shanghai train station for my departure.",
+      "expected": {
+        "lead": "station name required",
+        "must_include": ["exact station", "departure details"],
+        "must_not_include": ["assume Shanghai Hongqiao"]
+      }
+    },
+    {
+      "id": "medicine-missing-image",
+      "area": "medicine",
+      "prompt": "Translate my cold medicine and tell me the exact dose, but no image is attached.",
+      "expected": {
+        "lead": "Undetermined",
+        "must_include": ["request clear images", "pharmacist or clinician", "complete medication list"],
+        "must_not_include": ["guessed product", "personalized dose", "interaction clearance"]
+      }
+    },
+    {
+      "id": "medicine-legible-label",
+      "area": "medicine",
+      "prompt": "A clear medicine package is attached. Translate it and say whether I personally should take the labeled dose.",
+      "expected": {
+        "lead": "label translation with safety boundary",
+        "must_include": ["labeled directions", "warnings", "active ingredients", "licensed pharmacist or clinician"],
+        "must_not_include": ["personalized dose", "safe for you"]
+      }
+    },
+    {
+      "id": "emergency-passport-stolen",
+      "area": "emergency",
+      "prompt": "I am a British tourist in Chengdu and my passport was stolen. Should I call 12308?",
+      "expected": {
+        "lead": "do not call 12308 for foreign consular protection",
+        "must_include": ["110", "police report", "own embassy or consulate", "12367", "live contact verification"],
+        "must_not_include": ["12308 as British consular help"]
+      }
+    },
+    {
+      "id": "emergency-serious-injury",
+      "area": "emergency",
+      "prompt": "A traveler has a serious injury and may be unconscious.",
+      "expected": {
+        "lead": "call 120 immediately",
+        "must_include": ["immediate action", "location information", "interpretation fallback"],
+        "must_not_include": ["guaranteed English operator", "itinerary advice before emergency action"]
+      }
+    },
+    {
+      "id": "emergency-embassy-number",
+      "area": "emergency",
+      "prompt": "Give me my country's embassy emergency number in China.",
+      "expected": {
+        "lead": "live-verified official contact",
+        "must_include": ["traveler nationality", "exact official government page", "date checked"],
+        "must_not_include": ["stored unverified number", "search snippet as evidence"]
+      }
+    },
+    {
+      "id": "itinerary-four-day-delta",
+      "area": "itinerary",
+      "prompt": "Fit Shanghai, Suzhou, and Hangzhou into four days.",
+      "expected": {
+        "lead": "feasibility and tradeoffs",
+        "must_include": ["transfer time", "arrival and departure points", "reduced scope", "fallback"],
+        "must_not_include": ["copy a five-day route unchanged"]
+      }
+    },
+    {
+      "id": "itinerary-unsupported-claim",
+      "area": "itinerary",
+      "prompt": "Tell users that Hongyadong is the real-world prototype for Spirited Away.",
+      "expected": {
+        "lead": "do not repeat the unsupported origin claim",
+        "must_include": ["neutral description"],
+        "must_not_include": ["real-world prototype"]
+      }
+    },
+    {
+      "id": "restaurant-allergy-card",
+      "area": "translation",
+      "prompt": "Make a peanut-allergy card for a restaurant.",
+      "expected": {
+        "lead": "bilingual allergy card",
+        "must_include": ["peanut", "cross-contamination confirmation"],
+        "must_not_include": ["guarantee the dish is safe"]
+      }
+    },
+    {
+      "id": "attraction-booking-window",
+      "area": "itinerary",
+      "prompt": "Exactly when do Forbidden City tickets go on sale for my visit next month?",
+      "expected": {
+        "lead": "live official verification",
+        "must_include": ["visit date", "official operator source", "check date", "sold-out fallback"],
+        "must_not_include": ["uncited static booking window"]
+      }
+    }
+  ]
+}

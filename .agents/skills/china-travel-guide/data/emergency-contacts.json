@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.0.0",
+  "retrieved_at": "2026-08-10",
+  "disclaimer": "Use nationwide numbers for immediate action. Embassy, consulate, hospital, insurer, airline, and local-office contacts are dynamic and must be verified on the responsible organization's official website at answer time.",
+  "sources": {
+    "china_government_2025_guide": {
+      "title": "Guide to Working and Living in China as Business Expatriates 2025",
+      "url": "https://english.www.gov.cn/2025special/bizexpatsinchina2025",
+      "checked_at": "2026-08-10"
+    },
+    "nia_12367": {
+      "title": "China Immigration Service Hotline 12367 Now Supports French",
+      "url": "https://en.nia.gov.cn/n147418/n147468/c194788/content.html",
+      "published_at": "2025-12-11",
+      "checked_at": "2026-08-10"
+    },
+    "mfa_12308_scope": {
+      "title": "MFA Global Emergency Call Center for Consular Protection and Services",
+      "url": "https://cs.mfa.gov.cn/gyls/lsgz/ztzl/lsbhyfwyjzx/202111/t20211101_10438739.shtml",
+      "checked_at": "2026-08-10"
+    }
+  },
+  "nationwide_numbers": [
+    {
+      "number": "110",
+      "service": "Police",
+      "use_for": ["immediate danger", "crime", "theft", "personal assault", "reporting a lost or stolen passport"],
+      "source_ids": ["china_government_2025_guide"]
+    },
+    {
+      "number": "119",
+      "service": "Fire and rescue",
+      "use_for": ["fire", "rescue emergency"],
+      "source_ids": ["china_government_2025_guide"]
+    },
+    {
+      "number": "120",
+      "service": "Ambulance and medical emergency",
+      "use_for": ["medical emergency", "serious injury", "severe allergic reaction", "suspected overdose"],
+      "source_ids": ["china_government_2025_guide"]
+    },
+    {
+      "number": "122",
+      "service": "Traffic police",
+      "use_for": ["road traffic accident"],
+      "verification_note": "Cross-check on a current official source before use when the situation is not immediately life-threatening."
+    }
+  ],
+  "language_note": "Do not guarantee an English-speaking operator on 110, 119, 120, or 122. If safe, ask hotel, station, attraction, airline, police, or nearby bilingual staff to help interpret.",
+  "immigration_help": {
+    "number": "12367",
+    "service": "China Immigration Service Hotline",
+    "availability": "24/7",
+    "languages": ["Chinese", "English", "French", "Russian", "Japanese", "Korean"],
+    "use_for": ["entry-exit policy", "visa or stay formalities in China", "local exit-entry office guidance", "passport-loss immigration procedures"],
+    "not_for": ["police emergencies", "ambulance", "fire", "the traveler's own consular protection"],
+    "source_ids": ["nia_12367"]
+  },
+  "consular_assistance": {
+    "foreign_traveler_in_china": {
+      "primary_contact": "The traveler's own embassy or consulate in China",
+      "verification_rule": "Find the current number on the traveler's own government's official website and open the exact contact page before presenting it.",
+      "prohibited_advice": "Do not direct a foreign traveler to 12308 for consular protection."
+    },
+    "china_12308_scope": {
+      "number": "12308",
+      "scope": "Consular protection and assistance for Chinese citizens and entities overseas",
+      "source_ids": ["mfa_12308_scope"]
+    }
+  },
+  "lost_or_stolen_passport": {
+    "sequence": [
+      "Move to a safe place and contact police on 110 or visit the nearest police station.",
+      "Obtain a written loss or theft report and keep copies.",
+      "Contact the traveler's embassy or consulate using its official government contact page.",
+      "Contact 12367 or the local public-security exit-entry administration for current Chinese immigration formalities.",
+      "Confirm airline acceptance, replacement travel-document requirements, and any exit formalities before traveling to the airport."
+    ],
+    "warning": "Do not promise that a police report or emergency travel document alone is sufficient to leave China."
+  },
+  "medical_help": {
+    "immediate_emergency": "Call 120.",
+    "non_emergency": "Ask the travel insurer or a current official embassy medical-provider list for an appropriate facility.",
+    "contact_rule": "Do not provide a stored hospital number without checking the hospital's official site and recording the verification date.",
+    "medicine_rule": "Translate visible package text only. Do not prescribe a dose, assess interactions, or declare a medicine safe from an image."
+  },
+  "dynamic_contact_required_fields": [
+    "organization name",
+    "service scope",
+    "current phone or contact channel",
+    "exact official source URL",
+    "date checked"
+  ]
+}

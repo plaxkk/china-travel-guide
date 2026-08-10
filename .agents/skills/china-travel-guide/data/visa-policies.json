@@ -1,0 +1,605 @@
+{
+  "schema_version": "2.0.0",
+  "retrieved_at": "2026-08-10",
+  "authority": "National Immigration Administration of the People's Republic of China (NIA)",
+  "authority_domain": "en.nia.gov.cn",
+  "official_policy_index": "https://en.nia.gov.cn/n147418/n147463/index.html",
+  "consultation_hotline": "12367",
+  "disclaimer": "This is a dated snapshot of official NIA information, not a guarantee of admission. Before giving travel-critical advice, re-check the cited NIA page and, where relevant, the Chinese embassy or consulate responsible for the traveler's passport and place of application. Border inspection authorities make the final admission decision.",
+  "verification_rules": {
+    "always_collect": [
+      "nationality",
+      "passport type",
+      "passport expiry date",
+      "purpose of visit",
+      "arrival date",
+      "intended length of stay",
+      "entry port",
+      "exit port",
+      "previous and onward country or region",
+      "confirmed onward transport"
+    ],
+    "never_assume": [
+      "A country's inclusion applies to non-ordinary passports",
+      "Visa-free entry permits work, study, or news reporting",
+      "A stop in Hong Kong or Macao is the same country or region as the Chinese mainland for transit routing",
+      "A port visa is guaranteed on arrival",
+      "An extension or stay permit will be approved"
+    ],
+    "live_check_required": true
+  },
+  "sources": {
+    "unilateral_visa_free": {
+      "title": "List of Countries Covered by Unilateral Visa Exemption Policies",
+      "published_at": "2026-02-17",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c183390/content.html"
+    },
+    "transit_overview": {
+      "title": "Visa-Free Transit Policies",
+      "published_at": "2025-07-04",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c183412/content.html"
+    },
+    "transit_2025_expansion": {
+      "title": "Announcement on Implementing 10 New Measures to Support the Expansion of Opening-up and Serve High-quality Development",
+      "published_at": "2025-11-03",
+      "effective_at": "2025-11-05",
+      "url": "https://en.nia.gov.cn/n147418/n147468/c187308/content.html"
+    },
+    "regional_visa_free": {
+      "title": "Regional Visa-Free Entry Policies for Foreign Nationals",
+      "published_at": "2025-02-14",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c180637/content.html"
+    },
+    "mutual_visa_exemption_details": {
+      "title": "Details of Mutual Visa Exemption Agreements",
+      "published_at": "2025-04-14",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c181470/content.html"
+    },
+    "mutual_visa_exemption_qa": {
+      "title": "Q&A on Visa-Free Entry into China Under Mutual Visa Exemption Agreements",
+      "published_at": "2025-07-04",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c183401/content.html"
+    },
+    "port_visa_faq": {
+      "title": "FAQs About Port Visas and Other Related Issues",
+      "published_at": "2024-02-29",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c156102/content.html"
+    },
+    "exit_entry_law": {
+      "title": "Exit and Entry Administration Law of the People's Republic of China",
+      "published_at": "2021-04-01",
+      "url": "https://en.nia.gov.cn/n147418/n147458/c155978/content.html"
+    },
+    "foreigners_entry_exit_regulations": {
+      "title": "Regulations of the People's Republic of China on Administration of the Entry and Exit of Foreigners",
+      "published_at": "2021-03-10",
+      "url": "https://en.nia.gov.cn/n147418/n147458/c155970/content.html"
+    },
+    "visa_extension_service_guide": {
+      "title": "Visa Extension, Change and Reissuance for Foreigners",
+      "published_at": "2021-04-01",
+      "url": "https://en.nia.gov.cn/n147423/n147478/n147715/c158249/content.html"
+    },
+    "arrival_card": {
+      "title": "How to Submit Your Arrival Card to China Online",
+      "published_at": "2025-12-22",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c195170/content.html",
+      "official_form_url": "https://s.nia.gov.cn/ArrivalCardFillingPC/"
+    },
+    "online_accommodation_registration": {
+      "title": "Policy Interpretation of the Online Accommodation Registration Service for Foreigners Residing or Staying in Domiciles Other Than Hotels",
+      "published_at": "2026-03-20",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c197328/content.html",
+      "official_form_url": "https://s.nia.gov.cn"
+    }
+  },
+  "country_sets": {
+    "unilateral_visa_free_30_day": {
+      "declared_count": 50,
+      "countries": [
+        {"code": "AD", "name": "Andorra"},
+        {"code": "AT", "name": "Austria"},
+        {"code": "BE", "name": "Belgium"},
+        {"code": "BG", "name": "Bulgaria"},
+        {"code": "HR", "name": "Croatia"},
+        {"code": "CY", "name": "Cyprus"},
+        {"code": "DK", "name": "Denmark"},
+        {"code": "EE", "name": "Estonia"},
+        {"code": "FI", "name": "Finland"},
+        {"code": "FR", "name": "France"},
+        {"code": "DE", "name": "Germany"},
+        {"code": "GR", "name": "Greece"},
+        {"code": "HU", "name": "Hungary"},
+        {"code": "IS", "name": "Iceland"},
+        {"code": "IE", "name": "Ireland"},
+        {"code": "IT", "name": "Italy"},
+        {"code": "LV", "name": "Latvia"},
+        {"code": "LI", "name": "Liechtenstein"},
+        {"code": "LU", "name": "Luxembourg"},
+        {"code": "MT", "name": "Malta"},
+        {"code": "MC", "name": "Monaco"},
+        {"code": "ME", "name": "Montenegro"},
+        {"code": "NL", "name": "Netherlands"},
+        {"code": "MK", "name": "North Macedonia"},
+        {"code": "NO", "name": "Norway"},
+        {"code": "PL", "name": "Poland"},
+        {"code": "PT", "name": "Portugal"},
+        {"code": "RO", "name": "Romania"},
+        {"code": "RU", "name": "Russian Federation"},
+        {"code": "SK", "name": "Slovakia"},
+        {"code": "SI", "name": "Slovenia"},
+        {"code": "ES", "name": "Spain"},
+        {"code": "SE", "name": "Sweden"},
+        {"code": "CH", "name": "Switzerland"},
+        {"code": "GB", "name": "United Kingdom"},
+        {"code": "AU", "name": "Australia"},
+        {"code": "NZ", "name": "New Zealand"},
+        {"code": "BH", "name": "Bahrain"},
+        {"code": "BN", "name": "Brunei Darussalam"},
+        {"code": "JP", "name": "Japan"},
+        {"code": "KW", "name": "Kuwait"},
+        {"code": "OM", "name": "Oman"},
+        {"code": "KR", "name": "Republic of Korea"},
+        {"code": "SA", "name": "Saudi Arabia"},
+        {"code": "AR", "name": "Argentina"},
+        {"code": "BR", "name": "Brazil"},
+        {"code": "CA", "name": "Canada"},
+        {"code": "CL", "name": "Chile"},
+        {"code": "PE", "name": "Peru"},
+        {"code": "UY", "name": "Uruguay"}
+      ]
+    },
+    "transit_240_hour": {
+      "declared_count": 55,
+      "countries": [
+        {"code": "AL", "name": "Albania"},
+        {"code": "AT", "name": "Austria"},
+        {"code": "BY", "name": "Belarus"},
+        {"code": "BE", "name": "Belgium"},
+        {"code": "BA", "name": "Bosnia and Herzegovina"},
+        {"code": "BG", "name": "Bulgaria"},
+        {"code": "HR", "name": "Croatia"},
+        {"code": "CY", "name": "Cyprus"},
+        {"code": "CZ", "name": "Czech Republic"},
+        {"code": "DK", "name": "Denmark"},
+        {"code": "EE", "name": "Estonia"},
+        {"code": "FI", "name": "Finland"},
+        {"code": "FR", "name": "France"},
+        {"code": "DE", "name": "Germany"},
+        {"code": "GR", "name": "Greece"},
+        {"code": "HU", "name": "Hungary"},
+        {"code": "IS", "name": "Iceland"},
+        {"code": "IE", "name": "Ireland"},
+        {"code": "IT", "name": "Italy"},
+        {"code": "LV", "name": "Latvia"},
+        {"code": "LT", "name": "Lithuania"},
+        {"code": "LU", "name": "Luxembourg"},
+        {"code": "MT", "name": "Malta"},
+        {"code": "MC", "name": "Monaco"},
+        {"code": "ME", "name": "Montenegro"},
+        {"code": "NL", "name": "Netherlands"},
+        {"code": "MK", "name": "North Macedonia"},
+        {"code": "NO", "name": "Norway"},
+        {"code": "PL", "name": "Poland"},
+        {"code": "PT", "name": "Portugal"},
+        {"code": "RO", "name": "Romania"},
+        {"code": "RU", "name": "Russia"},
+        {"code": "RS", "name": "Serbia"},
+        {"code": "SK", "name": "Slovakia"},
+        {"code": "SI", "name": "Slovenia"},
+        {"code": "ES", "name": "Spain"},
+        {"code": "SE", "name": "Sweden"},
+        {"code": "CH", "name": "Switzerland"},
+        {"code": "UA", "name": "Ukraine"},
+        {"code": "GB", "name": "United Kingdom"},
+        {"code": "AR", "name": "Argentina"},
+        {"code": "BR", "name": "Brazil"},
+        {"code": "CA", "name": "Canada"},
+        {"code": "CL", "name": "Chile"},
+        {"code": "MX", "name": "Mexico"},
+        {"code": "US", "name": "United States"},
+        {"code": "AU", "name": "Australia"},
+        {"code": "NZ", "name": "New Zealand"},
+        {"code": "BN", "name": "Brunei"},
+        {"code": "ID", "name": "Indonesia"},
+        {"code": "JP", "name": "Japan"},
+        {"code": "QA", "name": "Qatar"},
+        {"code": "SG", "name": "Singapore"},
+        {"code": "KR", "name": "South Korea"},
+        {"code": "AE", "name": "United Arab Emirates"}
+      ]
+    },
+    "hainan_30_day": {
+      "declared_count": 59,
+      "countries": [
+        "Albania", "Argentina", "Australia", "Austria", "Belarus", "Belgium", "Bosnia and Herzegovina", "Brazil", "Brunei", "Bulgaria", "Canada", "Chile", "Croatia", "Cyprus", "Czech Republic", "Denmark", "Estonia", "Finland", "France", "Germany", "Greece", "Hungary", "Iceland", "Indonesia", "Ireland", "Italy", "Japan", "Kazakhstan", "Latvia", "Lithuania", "Luxembourg", "Malaysia", "Malta", "Mexico", "Monaco", "Montenegro", "Netherlands", "New Zealand", "North Macedonia", "Norway", "Philippines", "Poland", "Portugal", "Qatar", "Republic of Korea", "Romania", "Russia", "Serbia", "Singapore", "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland", "Thailand", "Ukraine", "United Arab Emirates", "United Kingdom", "United States"
+      ]
+    },
+    "asean_group": {
+      "declared_count": 10,
+      "countries": [
+        "Brunei", "Cambodia", "Indonesia", "Laos", "Malaysia", "Myanmar", "Philippines", "Singapore", "Thailand", "Vietnam"
+      ]
+    }
+  },
+  "policies": {
+    "unilateral_visa_free_30_day": {
+      "status": "current_as_of_retrieved_at",
+      "source_ids": ["unilateral_visa_free"],
+      "country_set": "unilateral_visa_free_30_day",
+      "passport_type": "ordinary passport",
+      "max_stay_days": 30,
+      "stay_clock": "Calculated from 00:00 on the day following entry.",
+      "eligible_purposes": [
+        "business",
+        "tourism",
+        "visiting relatives and friends",
+        "exchange visits",
+        "transit"
+      ],
+      "not_covered": ["work", "study", "news reporting", "other activities requiring prior approval"],
+      "valid_until": null,
+      "validity_note": "The NIA list published on 2026-02-17 does not state one common expiry date. Do not invent one; re-check the official page and country-specific MFA announcements before travel."
+    },
+    "visa_free_transit_24_hour": {
+      "status": "current_as_of_retrieved_at",
+      "source_ids": ["transit_overview", "transit_2025_expansion"],
+      "nationalities": "Nationals of all countries, subject to inspection and admission requirements.",
+      "max_stay_hours": 24,
+      "route_rule": "Must transit through the Chinese mainland to a third country or region.",
+      "required_documents": [
+        "valid international travel document",
+        "onward international flight, ship, or train ticket with a confirmed seat"
+      ],
+      "port_area_rule": "The traveler must remain in the restricted port area unless the immigration inspection authority grants a temporary entry permit.",
+      "inspection_exemption_expansion_effective_at": "2025-11-05",
+      "inspection_exemption_expansion_airports": [
+        "Tianjin Binhai International Airport",
+        "Dalian Zhoushuizi International Airport",
+        "Nanjing Lukou International Airport",
+        "Fuzhou Changle International Airport",
+        "Qingdao Jiaodong International Airport",
+        "Wuhan Tianhe International Airport",
+        "Nanning Wuxu International Airport",
+        "Haikou Meilan International Airport",
+        "Chongqing Jiangbei International Airport",
+        "Kunming Changshui International Airport"
+      ],
+      "inspection_exemption_note": "The 2025 announcement says the exemption was extended to these ten airports. Do not treat this expansion list as a complete list of every airport with an airside direct-transit arrangement. Confirm with the carrier and airport."
+    },
+    "visa_free_transit_240_hour": {
+      "status": "current_as_of_retrieved_at",
+      "source_ids": ["transit_overview", "transit_2025_expansion"],
+      "country_set": "transit_240_hour",
+      "max_stay_hours": 240,
+      "max_stay_days": 10,
+      "stay_clock": "Calculated from 00:00 on the day following entry.",
+      "route_rule": "Must transit from one country or region through the Chinese mainland to a different third country or region. A round trip such as A-China-A does not satisfy the third-country or region requirement.",
+      "requirements": [
+        "citizenship of one of the 55 eligible countries",
+        "valid international travel document with at least 3 months of validity",
+        "eligibility to enter the onward third country or region",
+        "interline ticket or other proof with confirmed arrangements and a departure date within 240 hours",
+        "entry through one of the 65 designated ports",
+        "stay within the permitted area",
+        "arrival card completion and immigration inspection"
+      ],
+      "eligible_purposes": ["tourism", "business", "visits", "family visits and reunions"],
+      "not_covered": ["work", "study", "news reporting", "other activities requiring prior approval"],
+      "declared_port_count": 65,
+      "declared_jurisdiction_count": 24,
+      "port_expansion_effective_at": "2025-11-05",
+      "ports_and_permitted_areas": [
+        {
+          "jurisdiction": "Beijing",
+          "ports": ["Beijing Capital International Airport", "Beijing Daxing International Airport"],
+          "permitted_area": "Beijing Municipality"
+        },
+        {
+          "jurisdiction": "Tianjin",
+          "ports": ["Tianjin Binhai International Airport", "Tianjin Port (Passenger)"],
+          "permitted_area": "Tianjin Municipality"
+        },
+        {
+          "jurisdiction": "Hebei",
+          "ports": ["Shijiazhuang Zhengding International Airport", "Qinhuangdao Port (Passenger)"],
+          "permitted_area": "Hebei Province"
+        },
+        {
+          "jurisdiction": "Liaoning",
+          "ports": ["Shenyang Taoxian International Airport", "Dalian Zhoushuizi International Airport", "Dalian Port (Passenger)"],
+          "permitted_area": "Liaoning Province"
+        },
+        {
+          "jurisdiction": "Shanghai",
+          "ports": ["Shanghai Hongqiao International Airport", "Shanghai Pudong International Airport", "Shanghai Port (Passenger)"],
+          "permitted_area": "Shanghai Municipality"
+        },
+        {
+          "jurisdiction": "Jiangsu",
+          "ports": ["Nanjing Lukou International Airport", "Sunan Shuofang International Airport", "Yangzhou Taizhou International Airport", "Lianyungang Port (Passenger)"],
+          "permitted_area": "Jiangsu Province"
+        },
+        {
+          "jurisdiction": "Zhejiang",
+          "ports": ["Hangzhou Xiaoshan International Airport", "Ningbo Lishe International Airport", "Wenzhou Longwan International Airport", "Yiwu Airport", "Wenzhou Port (Passenger)", "Zhoushan Port (Passenger)"],
+          "permitted_area": "Zhejiang Province"
+        },
+        {
+          "jurisdiction": "Anhui",
+          "ports": ["Hefei Xinqiao International Airport", "Huangshan Tunxi International Airport"],
+          "permitted_area": "Anhui Province"
+        },
+        {
+          "jurisdiction": "Fujian",
+          "ports": ["Fuzhou Changle International Airport", "Xiamen Gaoqi International Airport", "Quanzhou Jinjiang International Airport", "Wuyishan Airport", "Xiamen Port (Passenger)"],
+          "permitted_area": "Fujian Province"
+        },
+        {
+          "jurisdiction": "Shandong",
+          "ports": ["Jinan Yaoqiang International Airport", "Qingdao Jiaodong International Airport", "Yantai Penglai International Airport", "Weihai Dashuipo International Airport", "Qingdao Port (Passenger)"],
+          "permitted_area": "Shandong Province"
+        },
+        {
+          "jurisdiction": "Henan",
+          "ports": ["Zhengzhou Xinzheng International Airport"],
+          "permitted_area": "Henan Province"
+        },
+        {
+          "jurisdiction": "Hubei",
+          "ports": ["Wuhan Tianhe International Airport"],
+          "permitted_area": "Hubei Province"
+        },
+        {
+          "jurisdiction": "Hunan",
+          "ports": ["Changsha Huanghua International Airport", "Zhangjiajie Hehua International Airport"],
+          "permitted_area": "Hunan Province"
+        },
+        {
+          "jurisdiction": "Guangdong",
+          "ports": ["Guangzhou Baiyun International Airport", "Shenzhen Bao'an International Airport", "Jieyang Chaoshan International Airport", "Nansha Port (Passenger)", "Shekou Port (Passenger)", "Guangzhou Pazhou Ferry Terminal", "Zhongshan Port (Passenger)", "Hengqin Port", "Hong Kong-Zhuhai-Macao Bridge Port", "West Kowloon Station Port of Guangzhou-Shenzhen-Hong Kong Express Rail Link"],
+          "permitted_area": "Guangdong Province",
+          "exit_note": "Travelers may exit through any open port in Guangdong Province, subject to the policy and port procedures."
+        },
+        {
+          "jurisdiction": "Hainan",
+          "ports": ["Haikou Meilan International Airport", "Sanya Phoenix International Airport"],
+          "permitted_area": "Hainan Province"
+        },
+        {
+          "jurisdiction": "Chongqing",
+          "ports": ["Chongqing Jiangbei International Airport"],
+          "permitted_area": "Chongqing Municipality"
+        },
+        {
+          "jurisdiction": "Guizhou",
+          "ports": ["Guiyang Longdongbao International Airport"],
+          "permitted_area": "Guizhou Province"
+        },
+        {
+          "jurisdiction": "Shaanxi",
+          "ports": ["Xi'an Xianyang International Airport"],
+          "permitted_area": "Shaanxi Province"
+        },
+        {
+          "jurisdiction": "Shanxi",
+          "ports": ["Taiyuan Wusu International Airport"],
+          "permitted_area": "Taiyuan City and Datong City"
+        },
+        {
+          "jurisdiction": "Heilongjiang",
+          "ports": ["Harbin Taiping International Airport"],
+          "permitted_area": "Harbin City"
+        },
+        {
+          "jurisdiction": "Jiangxi",
+          "ports": ["Nanchang Changbei International Airport"],
+          "permitted_area": "Nanchang City and Jingdezhen City"
+        },
+        {
+          "jurisdiction": "Guangxi",
+          "ports": ["Nanning Wuxu International Airport", "Guilin Liangjiang International Airport", "Beihai Fucheng Airport", "Beihai Port (Passenger)"],
+          "permitted_area": "Nanning, Liuzhou, Guilin, Wuzhou, Beihai, Fangchenggang, Qinzhou, Guigang, Yulin, Hezhou, Hechi, and Laibin"
+        },
+        {
+          "jurisdiction": "Sichuan",
+          "ports": ["Chengdu Shuangliu International Airport", "Chengdu Tianfu International Airport"],
+          "permitted_area": "Chengdu, Zigong, Luzhou, Deyang, Suining, Neijiang, Leshan, Yibin, Ya'an, Meishan, and Ziyang"
+        },
+        {
+          "jurisdiction": "Yunnan",
+          "ports": ["Kunming Changshui International Airport", "Lijiang Sanyi International Airport", "Mohan Railway Port"],
+          "permitted_area": "Kunming, Yuxi, Chuxiong, Honghe, Wenshan, Pu'er, Xishuangbanna, Dali, and Lijiang"
+        }
+      ]
+    },
+    "regional_visa_free": {
+      "status": "current_as_of_retrieved_at",
+      "source_ids": ["regional_visa_free"],
+      "stay_clock": "For all listed regional policies, the stay is calculated from 00:00 on the day following entry.",
+      "precedence_note": "If the traveler qualifies under a mutual visa exemption agreement or China's unilateral visa exemption policy, those rules prevail.",
+      "programs": [
+        {
+          "id": "hainan_30_day",
+          "name": "Hainan 59-country visa-free entry",
+          "country_set": "hainan_30_day",
+          "passport_type": "ordinary passport",
+          "max_stay_days": 30,
+          "entry_ports": "All open ports in Hainan",
+          "permitted_area": "Hainan Province",
+          "eligible_purposes": ["tourism", "business", "visits", "family visits", "medical treatment", "conferences and exhibitions", "sports competitions"],
+          "not_covered": ["work", "study"]
+        },
+        {
+          "id": "cruise_groups_15_day",
+          "name": "Foreign tourist groups traveling by cruise ship",
+          "nationalities": "All foreign nationalities, subject to the group and itinerary requirements.",
+          "minimum_group_size": 2,
+          "organizer": "A travel agency registered in China must organize and receive the group.",
+          "max_stay_days": 15,
+          "entry_cities": ["Beihai", "Dalian", "Guangzhou", "Haikou", "Lianyungang", "Qingdao", "Sanya", "Shanghai", "Shenzhen", "Tianjin", "Wenzhou", "Xiamen", "Zhoushan"],
+          "permitted_area": "Beijing and Fujian, Guangdong, Guangxi, Hainan, Hebei, Jiangsu, Liaoning, Shandong, Shanghai, Tianjin, and Zhejiang",
+          "route_rule": "The group must continue to scheduled ports and depart China on the same cruise ship."
+        },
+        {
+          "id": "xishuangbanna_asean_group_6_day",
+          "name": "ASEAN tourist groups entering Xishuangbanna",
+          "country_set": "asean_group",
+          "passport_type": "ordinary passport",
+          "minimum_group_size": 2,
+          "organizer": "A travel agency registered in China must organize and receive the group.",
+          "max_stay_days": 6,
+          "entry_exit_ports": ["Xishuangbanna Gasa International Airport", "Mohan Railway Port", "Mohan Highway Port"],
+          "permitted_area": "Xishuangbanna Dai Autonomous Prefecture",
+          "group_rule": "Travelers must enter and leave as part of the group."
+        },
+        {
+          "id": "guilin_asean_group_6_day",
+          "name": "ASEAN tourist groups entering Guilin",
+          "country_set": "asean_group",
+          "passport_type": "ordinary passport",
+          "minimum_group_size": 2,
+          "organizer": "A travel agency registered in China must organize and receive the group.",
+          "max_stay_days": 6,
+          "entry_exit_ports": ["Guilin airport"],
+          "permitted_area": "Guilin, Guangxi Zhuang Autonomous Region",
+          "group_rule": "Travelers must enter and leave as part of the group."
+        },
+        {
+          "id": "hong_kong_macao_to_guangdong_group_6_day",
+          "name": "Tourist groups traveling from Hong Kong or Macao to Guangdong",
+          "nationalities": "Ordinary-passport holders from countries with diplomatic relations with China.",
+          "organizer": "A travel agency registered in Hong Kong or Macao must organize the group.",
+          "max_stay_days": 6,
+          "precondition": "Travelers must enter Hong Kong or Macao before entering Guangdong.",
+          "permitted_area": "Dongguan, Foshan, Guangzhou, Huizhou, Jiangmen, Shantou, Shenzhen, Zhaoqing, Zhongshan, and Zhuhai",
+          "group_rule": "Travelers must enter and exit the Chinese mainland as a group through an open port in one of the ten cities."
+        },
+        {
+          "id": "hong_kong_macao_to_hainan_group_6_day",
+          "name": "Tourist groups traveling from Hong Kong or Macao to Hainan",
+          "nationalities": "Ordinary-passport holders from countries with diplomatic relations with China.",
+          "organizer": "A travel agency registered in Hong Kong or Macao must organize the group.",
+          "max_stay_days": 6,
+          "precondition": "Travelers must enter Hong Kong or Macao before entering Hainan.",
+          "entry_exit_ports": "Any open port in Hainan",
+          "permitted_area": "Hainan Province",
+          "group_rule": "Travelers must enter and exit Hainan as a group."
+        }
+      ]
+    },
+    "mutual_visa_exemption": {
+      "status": "live_lookup_required",
+      "source_ids": ["mutual_visa_exemption_details", "mutual_visa_exemption_qa"],
+      "instruction": "Look up the traveler's country and exact passport or travel-document type in the official agreement table. Do not flatten the table into a single country list because covered documents, effective dates, stay limits, and notes differ by agreement.",
+      "common_but_not_universal_rule": "Many ordinary-passport agreements allow up to 30 days per stay and no more than 90 days in any rolling 180-day period; the agreement-specific row controls.",
+      "overstay_prevention": "A visa-exempt traveler who needs to remain because of an emergency or force majeure must apply for a stay permit at the local public security exit-entry administration before the visa-free period ends."
+    },
+    "port_visa": {
+      "status": "live_confirmation_required",
+      "source_ids": ["port_visa_faq", "exit_entry_law"],
+      "definition": "A port visa is an application method for urgent entry, not a separate visa category and not guaranteed visa-on-arrival access.",
+      "passport_type": "ordinary passport",
+      "eligible_situations": [
+        "urgent business cooperation",
+        "urgent visits and exchanges",
+        "urgent investment and entrepreneurship",
+        "urgent family visits or private affairs",
+        "humanitarian reasons such as attending a funeral or visiting a critically ill patient"
+      ],
+      "requirements": [
+        "insufficient time to obtain a visa from a Chinese embassy or consulate abroad",
+        "valid passport or other international travel document",
+        "supporting evidence of the urgent reason",
+        "entry through the port that issues the visa"
+      ],
+      "application_guidance": "Apply in advance directly or through the inviting party and obtain preliminary approval whenever possible. On-arrival applications may be refused.",
+      "entry_count": "single entry",
+      "max_stay_days": 30,
+      "source_reported_network": {
+        "ports": 99,
+        "cities": 72,
+        "as_reported_at": "2024-02-29",
+        "warning": "This count is from an older FAQ and must not be presented as a current complete network. Confirm the intended port with its port visa authority or 12367."
+      },
+      "group_tourist_port_visa": {
+        "minimum_group_size": 2,
+        "applicant": "The Chinese travel agency organizing and receiving the group must apply in advance.",
+        "documents": ["invitation letter", "group member list", "tourist reception plan"],
+        "entry_exit": "Approved groups may enter and exit through all open ports in China, subject to the issued group visa and port procedures."
+      }
+    },
+    "visa_or_stay_extension_and_reissuance": {
+      "status": "case_specific_approval_required",
+      "source_ids": ["port_visa_faq", "exit_entry_law", "visa_extension_service_guide"],
+      "visa_extension_deadline": "Apply to the local public security exit-entry administration at least 7 days before the current visa stay expires.",
+      "extension_limit": "The accumulated extension may not exceed the original duration of stay stated on the visa.",
+      "eligible_short_stay_categories": {
+        "extension_renewal_reissuance": ["M", "F", "S2", "Q2"],
+        "extension_reissuance": ["L"]
+      },
+      "visa_exempt_travelers": "If an emergency or force majeure requires a stay beyond the visa-free period, apply for a stay permit before expiry; do not describe this as an automatic visa extension.",
+      "approval_warning": "Approval is not guaranteed. If an extension is denied, the traveler must leave before the authorized stay expires."
+    },
+    "ordinary_visa_fallback": {
+      "status": "mission_specific_live_lookup_required",
+      "source_ids": ["exit_entry_law", "foreigners_entry_exit_regulations"],
+      "rule": "If no visa exemption or transit policy fits the traveler's passport, purpose, route, port, dates, and permitted area, the traveler must obtain the appropriate visa before entry from a Chinese embassy, consulate, or other authorized overseas visa-issuing authority.",
+      "categories": [
+        {"code": "C", "purpose": "Crew members performing duties on international trains, aircraft, or vessels; accompanying family members of vessel crew; and international road-transport drivers."},
+        {"code": "D", "purpose": "Permanent residence."},
+        {"code": "F", "purpose": "Exchanges, visits, study tours, or similar non-commercial activities."},
+        {"code": "G", "purpose": "Transit through China when a transit exemption does not apply or is not used."},
+        {"code": "J1", "purpose": "Resident foreign journalists working for permanent offices of foreign news agencies in China."},
+        {"code": "J2", "purpose": "Short-term news coverage by foreign journalists."},
+        {"code": "L", "purpose": "Tourism; Group L visas may be issued for group travel."},
+        {"code": "M", "purpose": "Commercial and trade activities."},
+        {"code": "Q1", "purpose": "Long-term family reunion with Chinese citizens or foreigners with Chinese permanent residence, or residence for fosterage and related purposes."},
+        {"code": "Q2", "purpose": "Short-term visits to relatives who are Chinese citizens living in China or foreigners with Chinese permanent residence."},
+        {"code": "R", "purpose": "High-level or urgently needed foreign talent meeting competent-authority requirements."},
+        {"code": "S1", "purpose": "Long-term visits by specified family members of foreigners residing in China for work, study, or other purposes, or long-term personal matters."},
+        {"code": "S2", "purpose": "Short-term visits by family members of foreigners staying or residing in China, or short-term personal matters."},
+        {"code": "X1", "purpose": "Long-term study in China."},
+        {"code": "X2", "purpose": "Short-term study in China."},
+        {"code": "Z", "purpose": "Work in China."}
+      ],
+      "duration_definition": {
+        "short_term": "No more than 180 days, inclusive.",
+        "long_term_or_resident": "More than 180 days.",
+        "stay_clock": "The duration of stay shown on a visa begins on the day after entry unless the issuing authority specifies otherwise."
+      },
+      "post_entry_warning": "A visa may state a deadline for applying for a residence permit after entry. Travelers entering for residence, work, long-term study, resident journalism, or other long-term purposes must follow the visa annotation and current local exit-entry requirements.",
+      "warning": "Do not state one universal processing time, validity period, stay duration, fee, or document checklist. These depend on visa type, nationality, place of application, and the issuing authority's current rules. The overseas issuing authority may require additional material or an interview."
+    }
+  },
+  "entry_and_stay_obligations": {
+    "arrival_card": {
+      "source_ids": ["transit_2025_expansion", "arrival_card"],
+      "online_filing_available_since": "2025-11-20",
+      "official_form_url": "https://s.nia.gov.cn/ArrivalCardFillingPC/",
+      "fallback": "Travelers unable to file in advance may complete it electronically or on paper at the port.",
+      "exemptions": [
+        "holders of a PRC Foreign Permanent Resident ID Card",
+        "holders of a Mainland Travel Permit for Hong Kong and Macao Residents (Non-Chinese Citizens)",
+        "holders of a group visa or travelers eligible for group visa-free entry",
+        "direct 24-hour transit passengers who do not leave the restricted port area",
+        "travelers entering and exiting on the same cruise ship",
+        "travelers entering through fast lanes",
+        "foreign employees of exit-entry transport vehicles"
+      ]
+    },
+    "accommodation_registration": {
+      "source_ids": ["mutual_visa_exemption_qa", "exit_entry_law", "online_accommodation_registration"],
+      "hotel": "The hotel completes registration under hotel public-security rules.",
+      "non_hotel": "The traveler or host must complete accommodation registration within 24 hours of arrival. Online registration has the same legal effect as on-site registration where the service is available.",
+      "online_pilot": {
+        "effective_at": "2026-03-20",
+        "regions": ["Hebei", "Liaoning", "Zhejiang", "Hubei", "Guangxi", "Chongqing", "Sichuan"],
+        "channels": ["NIA Government Service Platform", "NIA 12367 app", "NIA 12367 WeChat mini program", "Alipay mini program"],
+        "initial_registration_guidance": "The accommodation host should assist with the first online registration. A foreign traveler may register independently after a previous platform registration at the same address or when staying in a self-owned residence.",
+        "fallback": "Use a local public-security exit-entry service window or police station if online filing is unavailable or unsuccessful."
+      }
+    },
+    "scope_of_activity": "The traveler must not engage in activities inconsistent with the visa, visa exemption, temporary-entry permit, stay permit, or residence permit used for entry and stay."
+  }
+}

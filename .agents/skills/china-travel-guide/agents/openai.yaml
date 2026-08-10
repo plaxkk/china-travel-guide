@@ -1,0 +1,4 @@
+interface:
+  display_name: "China Travel Guide"
+  short_description: "Official-source travel help for China"
+  default_prompt: "Use $china-travel-guide to check my mainland China trip and give current, source-backed next steps."
