@@ -1,0 +1,33 @@
+{
+  "name": "china-travel-guide",
+  "version": "2.0.0",
+  "description": "Source-backed travel guidance for international visitors to mainland China.",
+  "author": {
+    "name": "plaxkk",
+    "url": "https://github.com/plaxkk"
+  },
+  "homepage": "https://github.com/plaxkk/china-travel-guide",
+  "repository": "https://github.com/plaxkk/china-travel-guide",
+  "keywords": [
+    "china",
+    "travel",
+    "visa",
+    "transit",
+    "payments",
+    "rail"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "China Travel Guide",
+    "shortDescription": "Official-source travel help for mainland China",
+    "longDescription": "Source-backed workflows for entry, payments, transport, translation, emergencies, consular help, and itinerary planning in mainland China.",
+    "developerName": "plaxkk",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Check my mainland China entry options and cite current official sources.",
+      "Help me set up payments and backups for a trip to mainland China.",
+      "Plan my China itinerary with current transport, booking, and safety checks."
+    ]
+  }
+}

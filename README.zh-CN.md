@@ -38,7 +38,7 @@ npx skills add plaxkk/china-travel-guide --skill china-travel-guide -g -a codex 
 ```bash
 git clone https://github.com/plaxkk/china-travel-guide.git
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R china-travel-guide/.agents/skills/china-travel-guide "${CODEX_HOME:-$HOME/.codex}/skills"
+cp -R china-travel-guide/skills/china-travel-guide "${CODEX_HOME:-$HOME/.codex}/skills"
 ```
 
 更新由安装器管理的副本：
@@ -62,9 +62,11 @@ npx skills update -g china-travel-guide
 
 ## 工作方式
 
-此 Skill 从 [`SKILL.md`](.agents/skills/china-travel-guide/SKILL.md) 开始，并按需逐步加载与问题相关的资源：[`data/`](.agents/skills/china-travel-guide/data/) 中维护的政策和旅行数据、[`references/`](.agents/skills/china-travel-guide/references/) 中的官方来源注册表、[`scripts/`](.agents/skills/china-travel-guide/scripts/) 中的验证辅助工具，以及 [`tests/`](.agents/skills/china-travel-guide/tests/) 中的行为和单元测试。
+此 Skill 从 [`SKILL.md`](skills/china-travel-guide/SKILL.md) 开始，并按需逐步加载与问题相关的资源：[`data/`](skills/china-travel-guide/data/) 中维护的政策和旅行数据、[`references/`](skills/china-travel-guide/references/) 中的官方来源注册表、[`scripts/`](skills/china-travel-guide/scripts/) 中的验证辅助工具，以及 [`tests/`](skills/china-travel-guide/tests/) 中的行为和单元测试。
 
-对于动态的实务问题，它先从[官方来源注册表](.agents/skills/china-travel-guide/references/official-sources.md)开始，再核查相应主管机构的当前页面。回复会区分已确认的事实、有条件的结论和缺失的信息。
+本仓库通过 [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json) 打包为仅包含 Skill 的 Codex 插件；manifest 将 `./skills/` 声明为 Skill 集合目录。
+
+对于动态的实务问题，它先从[官方来源注册表](skills/china-travel-guide/references/official-sources.md)开始，再核查相应主管机构的当前页面。回复会区分已确认的事实、有条件的结论和缺失的信息。
 
 ## 安全与信任模型
 
@@ -77,31 +79,38 @@ npx skills update -g china-travel-guide
 ## 仓库结构
 
 ```text
-.agents/skills/china-travel-guide/
-├── SKILL.md                 # Runtime instructions and resource routing
-├── agents/openai.yaml       # Codex-facing Skill metadata
-├── data/                    # Maintained policy, emergency, phrase, and route snapshots
-├── references/              # Official-source registry
-├── scripts/                 # Repository validators
-└── tests/                   # Behavior-case inventory and unit tests
+.codex-plugin/
+└── plugin.json                     # Codex 插件清单
+skills/
+└── china-travel-guide/
+    ├── SKILL.md                    # 运行时指令与资源路由
+    ├── agents/openai.yaml          # 面向 Codex 的 Skill 元数据
+    ├── data/                       # 维护中的政策、应急、短语和路线快照
+    ├── references/                 # 官方来源注册表
+    ├── scripts/                    # Skill 验证器
+    └── tests/                      # 行为用例清单与 Skill 单元测试
+tests/
+└── test_plugin_layout.py           # 仓库打包集成测试
 ```
 
 ## 验证
 
-请在仓库根目录运行以下检查。第一条命令使用本地 Codex 安装路径，该路径可能因环境而异。
+请在仓库根目录运行以下检查。前两条命令使用本地 Codex 系统 Skill 路径，该路径可能因环境而异。
 
 ```bash
-python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" .agents/skills/china-travel-guide
-python3 .agents/skills/china-travel-guide/scripts/validate_skill.py
-python3 .agents/skills/china-travel-guide/scripts/validate_visa_policies.py
-python3 -m unittest discover -s .agents/skills/china-travel-guide/tests -v
+python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/plugin-creator/scripts/validate_plugin.py" .
+python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" skills/china-travel-guide
+python3 skills/china-travel-guide/scripts/validate_skill.py
+python3 skills/china-travel-guide/scripts/validate_visa_policies.py
+python3 -m unittest discover -s skills/china-travel-guide/tests -v
+python3 -m unittest discover -s tests -v
 ```
 
-根据已提交的构件，仓库当前包含 18 个行为用例和 8 个单元测试。这些是清单数量，并非覆盖率声明。
+根据已提交的构件，仓库当前包含 18 个行为用例，以及覆盖 Skill 与仓库打包检查的 9 个单元测试。这些是清单数量，并非覆盖率声明。
 
 ## 数据时效性
 
-政策维护者应以[官方来源注册表](.agents/skills/china-travel-guide/references/official-sources.md)作为更新起点。对于每一项与行程密切相关的变更，请更新来源 URL、来源日期和核验日期，然后确认当前官方页面仍支持该指南。
+政策维护者应以[官方来源注册表](skills/china-travel-guide/references/official-sources.md)作为更新起点。对于每一项与行程密切相关的变更，请更新来源 URL、来源日期和核验日期，然后确认当前官方页面仍支持该指南。
 
 ## 贡献
 

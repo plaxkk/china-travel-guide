@@ -38,7 +38,7 @@ For a dependency-free manual Codex installation:
 ```bash
 git clone https://github.com/plaxkk/china-travel-guide.git
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R china-travel-guide/.agents/skills/china-travel-guide "${CODEX_HOME:-$HOME/.codex}/skills"
+cp -R china-travel-guide/skills/china-travel-guide "${CODEX_HOME:-$HOME/.codex}/skills"
 ```
 
 To update an installer-managed copy:
@@ -62,9 +62,11 @@ Use $china-travel-guide to help after my passport was stolen in Shanghai. Give e
 
 ## How it works
 
-The Skill starts with [`SKILL.md`](.agents/skills/china-travel-guide/SKILL.md) and progressively loads the resources relevant to the question: maintained policy and travel data in [`data/`](.agents/skills/china-travel-guide/data/), the official-source registry in [`references/`](.agents/skills/china-travel-guide/references/), validation helpers in [`scripts/`](.agents/skills/china-travel-guide/scripts/), and behavior and unit tests in [`tests/`](.agents/skills/china-travel-guide/tests/).
+The Skill starts with [`SKILL.md`](skills/china-travel-guide/SKILL.md) and progressively loads the resources relevant to the question: maintained policy and travel data in [`data/`](skills/china-travel-guide/data/), the official-source registry in [`references/`](skills/china-travel-guide/references/), validation helpers in [`scripts/`](skills/china-travel-guide/scripts/), and behavior and unit tests in [`tests/`](skills/china-travel-guide/tests/).
 
-For dynamic operational questions, it begins with the [official source registry](.agents/skills/china-travel-guide/references/official-sources.md), then checks the relevant authority's current page. The response separates confirmed facts, conditional conclusions, and missing information.
+The repository is packaged as a skill-only Codex plugin through [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json); the manifest exposes the Skill collection at `./skills/`.
+
+For dynamic operational questions, it begins with the [official source registry](skills/china-travel-guide/references/official-sources.md), then checks the relevant authority's current page. The response separates confirmed facts, conditional conclusions, and missing information.
 
 ## Safety and trust model
 
@@ -77,31 +79,38 @@ For dynamic operational questions, it begins with the [official source registry]
 ## Repository structure
 
 ```text
-.agents/skills/china-travel-guide/
-├── SKILL.md                 # Runtime instructions and resource routing
-├── agents/openai.yaml       # Codex-facing Skill metadata
-├── data/                    # Maintained policy, emergency, phrase, and route snapshots
-├── references/              # Official-source registry
-├── scripts/                 # Repository validators
-└── tests/                   # Behavior-case inventory and unit tests
+.codex-plugin/
+└── plugin.json                     # Codex plugin manifest
+skills/
+└── china-travel-guide/
+    ├── SKILL.md                    # Runtime instructions and resource routing
+    ├── agents/openai.yaml          # Codex-facing Skill metadata
+    ├── data/                       # Maintained policy, emergency, phrase, and route snapshots
+    ├── references/                 # Official-source registry
+    ├── scripts/                    # Skill validators
+    └── tests/                      # Behavior-case inventory and Skill unit tests
+tests/
+└── test_plugin_layout.py           # Repository packaging integration test
 ```
 
 ## Validation
 
-Run these checks from the repository root. The first command uses a local Codex installation path, which may differ by environment.
+Run these checks from the repository root. The first two commands use local Codex system-skill paths, which may differ by environment.
 
 ```bash
-python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" .agents/skills/china-travel-guide
-python3 .agents/skills/china-travel-guide/scripts/validate_skill.py
-python3 .agents/skills/china-travel-guide/scripts/validate_visa_policies.py
-python3 -m unittest discover -s .agents/skills/china-travel-guide/tests -v
+python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/plugin-creator/scripts/validate_plugin.py" .
+python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" skills/china-travel-guide
+python3 skills/china-travel-guide/scripts/validate_skill.py
+python3 skills/china-travel-guide/scripts/validate_visa_policies.py
+python3 -m unittest discover -s skills/china-travel-guide/tests -v
+python3 -m unittest discover -s tests -v
 ```
 
-Based on the checked-in artifacts, the repository currently contains 18 behavior cases and 8 unit tests. These are inventory counts, not a coverage claim.
+Based on the checked-in artifacts, the repository currently contains 18 behavior cases and 9 unit tests across the Skill and repository packaging checks. These are inventory counts, not a coverage claim.
 
 ## Data freshness
 
-Policy maintainers should use the [official source registry](.agents/skills/china-travel-guide/references/official-sources.md) as the starting point for updates. For every travel-critical change, update the source URL, source date, and check date, then confirm the current official page still supports the guidance.
+Policy maintainers should use the [official source registry](skills/china-travel-guide/references/official-sources.md) as the starting point for updates. For every travel-critical change, update the source URL, source date, and check date, then confirm the current official page still supports the guidance.
 
 ## Contributing
 

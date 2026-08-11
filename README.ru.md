@@ -38,7 +38,7 @@ npx skills add plaxkk/china-travel-guide --skill china-travel-guide -g -a codex 
 ```bash
 git clone https://github.com/plaxkk/china-travel-guide.git
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R china-travel-guide/.agents/skills/china-travel-guide "${CODEX_HOME:-$HOME/.codex}/skills"
+cp -R china-travel-guide/skills/china-travel-guide "${CODEX_HOME:-$HOME/.codex}/skills"
 ```
 
 Чтобы обновить копию, управляемую установщиком:
@@ -62,9 +62,11 @@ npx skills update -g china-travel-guide
 
 ## Как это работает
 
-Skill начинается с [`SKILL.md`](.agents/skills/china-travel-guide/SKILL.md) и постепенно загружает ресурсы, относящиеся к вопросу: поддерживаемые данные о политиках и поездках в [`data/`](.agents/skills/china-travel-guide/data/), реестр официальных источников в [`references/`](.agents/skills/china-travel-guide/references/), вспомогательные средства проверки в [`scripts/`](.agents/skills/china-travel-guide/scripts/), а также поведенческие и модульные тесты в [`tests/`](.agents/skills/china-travel-guide/tests/).
+Skill начинается с [`SKILL.md`](skills/china-travel-guide/SKILL.md) и постепенно загружает ресурсы, относящиеся к вопросу: поддерживаемые данные о политиках и поездках в [`data/`](skills/china-travel-guide/data/), реестр официальных источников в [`references/`](skills/china-travel-guide/references/), вспомогательные средства проверки в [`scripts/`](skills/china-travel-guide/scripts/), а также поведенческие и модульные тесты в [`tests/`](skills/china-travel-guide/tests/).
 
-Для динамичных операционных вопросов он начинает с [реестра официальных источников](.agents/skills/china-travel-guide/references/official-sources.md), затем проверяет текущую страницу соответствующего органа. Ответ отделяет подтверждённые факты, условные выводы и недостающую информацию.
+Репозиторий упакован как плагин Codex, содержащий только Skill, через [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json); манифест публикует `./skills/` как каталог коллекции Skill.
+
+Для динамичных операционных вопросов он начинает с [реестра официальных источников](skills/china-travel-guide/references/official-sources.md), затем проверяет текущую страницу соответствующего органа. Ответ отделяет подтверждённые факты, условные выводы и недостающую информацию.
 
 ## Модель безопасности и доверия
 
@@ -77,31 +79,38 @@ Skill начинается с [`SKILL.md`](.agents/skills/china-travel-guide/SKI
 ## Структура репозитория
 
 ```text
-.agents/skills/china-travel-guide/
-├── SKILL.md                 # Runtime instructions and resource routing
-├── agents/openai.yaml       # Codex-facing Skill metadata
-├── data/                    # Maintained policy, emergency, phrase, and route snapshots
-├── references/              # Official-source registry
-├── scripts/                 # Repository validators
-└── tests/                   # Behavior-case inventory and unit tests
+.codex-plugin/
+└── plugin.json                     # Манифест плагина Codex
+skills/
+└── china-travel-guide/
+    ├── SKILL.md                    # Инструкции выполнения и маршрутизация ресурсов
+    ├── agents/openai.yaml          # Метаданные Skill для Codex
+    ├── data/                       # Поддерживаемые снимки политик, экстренных данных, фраз и маршрутов
+    ├── references/                 # Реестр официальных источников
+    ├── scripts/                    # Средства проверки Skill
+    └── tests/                      # Реестр поведенческих сценариев и модульные тесты Skill
+tests/
+└── test_plugin_layout.py           # Интеграционный тест упаковки репозитория
 ```
 
 ## Проверка
 
-Запустите эти проверки из корня репозитория. Первая команда использует локальный путь установки Codex, который может отличаться в зависимости от окружения.
+Запустите эти проверки из корня репозитория. Первые две команды используют локальные пути системных Skill Codex, которые могут отличаться в зависимости от окружения.
 
 ```bash
-python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" .agents/skills/china-travel-guide
-python3 .agents/skills/china-travel-guide/scripts/validate_skill.py
-python3 .agents/skills/china-travel-guide/scripts/validate_visa_policies.py
-python3 -m unittest discover -s .agents/skills/china-travel-guide/tests -v
+python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/plugin-creator/scripts/validate_plugin.py" .
+python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" skills/china-travel-guide
+python3 skills/china-travel-guide/scripts/validate_skill.py
+python3 skills/china-travel-guide/scripts/validate_visa_policies.py
+python3 -m unittest discover -s skills/china-travel-guide/tests -v
+python3 -m unittest discover -s tests -v
 ```
 
-Согласно артефактам в репозитории, сейчас в нём содержатся 18 поведенческих сценариев и 8 модульных тестов. Это инвентарные количества, а не заявление о покрытии.
+Согласно артефактам в репозитории, сейчас в нём содержатся 18 поведенческих сценариев и 9 модульных тестов, охватывающих проверки Skill и упаковки репозитория. Это инвентарные количества, а не заявление о покрытии.
 
 ## Актуальность данных
 
-Специалисты, поддерживающие политики, должны начинать обновления с [реестра официальных источников](.agents/skills/china-travel-guide/references/official-sources.md). Для каждого критически важного для поездки изменения обновите URL источника, дату источника и дату проверки, затем подтвердите, что текущая официальная страница всё ещё поддерживает рекомендацию.
+Специалисты, поддерживающие политики, должны начинать обновления с [реестра официальных источников](skills/china-travel-guide/references/official-sources.md). Для каждого критически важного для поездки изменения обновите URL источника, дату источника и дату проверки, затем подтвердите, что текущая официальная страница всё ещё поддерживает рекомендацию.
 
 ## Вклад
 
