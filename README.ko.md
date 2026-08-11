@@ -38,7 +38,7 @@ npx skills add plaxkk/china-travel-guide --skill china-travel-guide -g -a codex 
 ```bash
 git clone https://github.com/plaxkk/china-travel-guide.git
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R china-travel-guide/.agents/skills/china-travel-guide "${CODEX_HOME:-$HOME/.codex}/skills"
+cp -R china-travel-guide/skills/china-travel-guide "${CODEX_HOME:-$HOME/.codex}/skills"
 ```
 
 설치 프로그램이 관리하는 복사본을 업데이트하려면 다음을 사용하세요.
@@ -62,9 +62,11 @@ Codex에서 다음 프롬프트를 사용하세요.
 
 ## 작동 방식
 
-이 Skill은 [`SKILL.md`](.agents/skills/china-travel-guide/SKILL.md)에서 시작하여 질문과 관련된 리소스를 점진적으로 불러옵니다. 여기에는 [`data/`](.agents/skills/china-travel-guide/data/)의 관리되는 정책 및 여행 데이터, [`references/`](.agents/skills/china-travel-guide/references/)의 공식 출처 등록부, [`scripts/`](.agents/skills/china-travel-guide/scripts/)의 검증 도우미, [`tests/`](.agents/skills/china-travel-guide/tests/)의 동작 및 단위 테스트가 포함됩니다.
+이 Skill은 [`SKILL.md`](skills/china-travel-guide/SKILL.md)에서 시작하여 질문과 관련된 리소스를 점진적으로 불러옵니다. 여기에는 [`data/`](skills/china-travel-guide/data/)의 관리되는 정책 및 여행 데이터, [`references/`](skills/china-travel-guide/references/)의 공식 출처 등록부, [`scripts/`](skills/china-travel-guide/scripts/)의 검증 도우미, [`tests/`](skills/china-travel-guide/tests/)의 동작 및 단위 테스트가 포함됩니다.
 
-동적으로 변하는 운영 질문의 경우 [공식 출처 등록부](.agents/skills/china-travel-guide/references/official-sources.md)에서 시작한 다음 관련 당국의 현재 페이지를 확인합니다. 응답은 확인된 사실, 조건부 결론 및 누락된 정보를 구분합니다.
+이 저장소는 [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json)을 통해 Skill 전용 Codex 플러그인으로 패키징되며, 매니페스트는 `./skills/`를 Skill 컬렉션 디렉터리로 노출합니다.
+
+동적으로 변하는 운영 질문의 경우 [공식 출처 등록부](skills/china-travel-guide/references/official-sources.md)에서 시작한 다음 관련 당국의 현재 페이지를 확인합니다. 응답은 확인된 사실, 조건부 결론 및 누락된 정보를 구분합니다.
 
 ## 안전 및 신뢰 모델
 
@@ -77,31 +79,38 @@ Codex에서 다음 프롬프트를 사용하세요.
 ## 저장소 구조
 
 ```text
-.agents/skills/china-travel-guide/
-├── SKILL.md                 # Runtime instructions and resource routing
-├── agents/openai.yaml       # Codex-facing Skill metadata
-├── data/                    # Maintained policy, emergency, phrase, and route snapshots
-├── references/              # Official-source registry
-├── scripts/                 # Repository validators
-└── tests/                   # Behavior-case inventory and unit tests
+.codex-plugin/
+└── plugin.json                     # Codex 플러그인 매니페스트
+skills/
+└── china-travel-guide/
+    ├── SKILL.md                    # 런타임 지침 및 리소스 라우팅
+    ├── agents/openai.yaml          # Codex용 Skill 메타데이터
+    ├── data/                       # 관리되는 정책, 긴급, 문구 및 경로 스냅샷
+    ├── references/                 # 공식 출처 등록부
+    ├── scripts/                    # Skill 검증기
+    └── tests/                      # 동작 사례 목록 및 Skill 단위 테스트
+tests/
+└── test_plugin_layout.py           # 저장소 패키징 통합 테스트
 ```
 
 ## 검증
 
-저장소 루트에서 다음 검사를 실행하세요. 첫 번째 명령은 환경에 따라 달라질 수 있는 로컬 Codex 설치 경로를 사용합니다.
+저장소 루트에서 다음 검사를 실행하세요. 처음 두 명령은 환경에 따라 달라질 수 있는 로컬 Codex 시스템 Skill 경로를 사용합니다.
 
 ```bash
-python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" .agents/skills/china-travel-guide
-python3 .agents/skills/china-travel-guide/scripts/validate_skill.py
-python3 .agents/skills/china-travel-guide/scripts/validate_visa_policies.py
-python3 -m unittest discover -s .agents/skills/china-travel-guide/tests -v
+python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/plugin-creator/scripts/validate_plugin.py" .
+python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" skills/china-travel-guide
+python3 skills/china-travel-guide/scripts/validate_skill.py
+python3 skills/china-travel-guide/scripts/validate_visa_policies.py
+python3 -m unittest discover -s skills/china-travel-guide/tests -v
+python3 -m unittest discover -s tests -v
 ```
 
-체크인된 산출물을 기준으로 이 저장소에는 현재 동작 사례 18개와 단위 테스트 8개가 있습니다. 이는 목록 수이며, 커버리지 주장이 아닙니다.
+체크인된 산출물을 기준으로 이 저장소에는 현재 동작 사례 18개와 Skill 및 저장소 패키징 검사를 아우르는 단위 테스트 9개가 있습니다. 이는 목록 수이며, 커버리지 주장이 아닙니다.
 
 ## 데이터 최신성
 
-정책 관리자는 업데이트의 출발점으로 [공식 출처 등록부](.agents/skills/china-travel-guide/references/official-sources.md)를 사용해야 합니다. 여행에 중대한 변경마다 출처 URL, 출처 날짜 및 확인일을 업데이트한 후, 현재 공식 페이지가 여전히 해당 안내를 뒷받침하는지 확인하세요.
+정책 관리자는 업데이트의 출발점으로 [공식 출처 등록부](skills/china-travel-guide/references/official-sources.md)를 사용해야 합니다. 여행에 중대한 변경마다 출처 URL, 출처 날짜 및 확인일을 업데이트한 후, 현재 공식 페이지가 여전히 해당 안내를 뒷받침하는지 확인하세요.
 
 ## 기여하기
 
